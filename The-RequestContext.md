@@ -1,5 +1,3 @@
-# RequestContext
-
 Every API or utility function call in the SDK requires a RequestContext object as a parameter.  The RequestContext is a class that holds the default configuration values used to make Canvas API requests.  The two required values for setting up a RequestContext are: 1) an OAuth String token (obtained from a given Canvas instance), and 2) the base API url for the Canvas instance calls are to be made against - this url will typically end in /api.  Once the SDK is installed, setting up a RequestContext can be as simple as:
 
 ```python

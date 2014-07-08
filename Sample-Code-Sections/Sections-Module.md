@@ -12,7 +12,8 @@ from canvas_sdk.methods import sections
 request_context = ...  # Create or retrieve a stored one
 course_id = 1234  # Replace with a real course id
 results = sections.list_course_sections(request_context, course_id)
-print "section list data is %s" % results.json()
+for idx, section in enumerate(results.json()):
+    print "section %d has data %s" % (idx, section)
 ```
 
 To include the set of students within a list of sections:

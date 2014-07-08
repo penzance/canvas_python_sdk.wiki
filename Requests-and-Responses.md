@@ -1,6 +1,6 @@
 ## The Requests Library
 
-The Canvas SDK relies heavily upon the [Requests](http://docs.python-requests.org/) library for making REST calls to the Canvas API.  A user of the library doesn't have to know how the Requests library works (although it may be beneficial), but should be familiar with what the library returns as a Response.  Many of the optional request parameters that can be passed to the resource functions are a subset of the Requests library's optional parameters.
+The Canvas SDK relies heavily upon the [Requests](http://docs.python-requests.org/) library for making REST calls to the Canvas API.  A user of the library doesn't have to know how the Requests library works (although it may be beneficial), but should be familiar with what the library returns as a Response.  Also, many of the optional request parameters that can be passed to the resource functions are a subset of the Requests library's optional parameters.
 
 ## The Response object
 

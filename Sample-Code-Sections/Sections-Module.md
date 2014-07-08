@@ -28,7 +28,7 @@ sections_with_students = [section for sections in results.json() if len(section[
 print "sections with student data are %s" % sections_with_students
 ```
 
-## Create a section
+## Create a course section
 
 To create a course section with optional SIS section id:
 

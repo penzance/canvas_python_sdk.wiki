@@ -43,4 +43,15 @@ results = sections.create_course_section(request_context, course_id, section_nam
 print "new section was created as: %s" % results.json()
 ```
 
+## Delete a section
 
+Deleting a section returns the former Section:
+
+```python
+from canvas_sdk.methods import sections
+
+request_context = ...  # Create or retrieve a stored one
+section_id = 999  # Replace with a real section id
+results = sections.delete_section(request_context, course_id)
+print "The section that was just deleted is: %s" % results.json()
+```

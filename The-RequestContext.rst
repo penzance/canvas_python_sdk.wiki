@@ -1,6 +1,7 @@
-Every API or utility function call in the SDK requires a RequestContext object as a parameter.  The RequestContext is a class that holds the default configuration values used to make Canvas API requests.  The two required values for setting up a RequestContext are: 1) an OAuth String token (obtained from a given Canvas instance), and 2) the base API url for the Canvas instance calls are to be made against - this url will typically end in /api.  Once the SDK is installed, setting up a RequestContext can be as simple as:
+Every API or utility function call in the SDK requires a RequestContext object as a parameter.  The RequestContext is a class that holds the default configuration values used to make Canvas API requests.  The two required values for setting up a RequestContext are: 1) an OAuth String token (obtained from a given Canvas instance), and 2) the base API url for the Canvas instance calls are to be made against - this url will typically end in /api.  Once the SDK is installed, setting up a RequestContext can be as simple as -
 
 .. code:: python
+
     from canvas_sdk import RequestContext
 
     oauth_token = 'secret-token'
@@ -11,9 +12,10 @@ Every API or utility function call in the SDK requires a RequestContext object a
 Optional Parameters
 ~~~~~~~~~~~~~~~~~~~
 
-There are a number of optional context parameters for the API requests made using the RequestContext.  Refer to the SDK doc for the full list.  Below is an example where the timeout value for HTTP requests is set, as well as a default per_page value for API methods that return a list of data:
+There are a number of optional context parameters for the API requests made using the RequestContext.  Refer to the SDK doc for the full list.  Below is an example where the timeout value for HTTP requests is set, as well as a default per_page value for API methods that return a list of data.
 
 .. code:: python
+
     from canvas_sdk import RequestContext
 
     oauth_token = 'secret-token'
@@ -29,6 +31,7 @@ Initializing from a dictionary
 It may be convenient to store a set of configuration values for the RequestContext in a dictionary and use it for initialization.  The below example uses a dictionary of SDK default values that is stored in a config module to initialize a context.
 
 .. code:: python
+
     # config.py
 
     SDK_DEFAULTS = {

@@ -67,7 +67,7 @@ from canvas_sdk.methods import sections
 
 request_context = ...  # Create or retrieve a stored one
 section_id = 4321
-results = sections. get_section_information_sections(request_context, section_id)
+results = sections.get_section_information_sections(request_context, section_id)
 print "section details: %s" % results.json()
 ```
 

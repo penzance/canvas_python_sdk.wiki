@@ -2,7 +2,6 @@ Copy the code below into a file called example.py (or whatever you want to call 
 Replace the values for course_id, oauth_token, and canvas_url with your real values.
 
 ```python
-import canvas_sdk
 from canvas_sdk.methods import sections
 from canvas_sdk import RequestContext
 

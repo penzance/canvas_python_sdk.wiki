@@ -14,7 +14,7 @@ python setup.py install
 
 ## Use sphinx to auto generate documentation 
 
-You will need to [install Sphinx](http://sphinx-doc.org/)
+Sphinx was installed along with the SDK. Click here if you need to [reinstall Sphinx](http://sphinx-doc.org/)
 
 ```
 cd canvas_python_sdk

@@ -33,4 +33,4 @@ save and close the file
 
 $make html
 ```
-Now you can open the file canvas_python_sdk/canvas_sdk/docs/_build/html/index.html in a browser
+Now you can open the file canvas_python_sdk/canvas_sdk/docs/_build/html/index.html in a browser. You may want to move the docs folder to another location or host it locally.

@@ -3,13 +3,10 @@
 This will serve as a temporary home for sample code and documentation related to the SDK.
 
 ## How to install the SDK
+
+To install the latest version from master:
 ```
-git clone https://github.com/penzance/canvas_python_sdk.git
-
-cd canvas_python_sdk
-
-python setup.py install
-
+pip install git+ssh://git@github.com/penzance/canvas_python_sdk#egg=canvas_sdk
 ```
 
 ## Use sphinx to auto generate documentation 

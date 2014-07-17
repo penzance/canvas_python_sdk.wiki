@@ -12,7 +12,7 @@ Every API or utility function call in the SDK requires a RequestContext object a
 Optional Parameters
 ~~~~~~~~~~~~~~~~~~~
 
-There are a number of optional context parameters for the API requests made using the RequestContext.  To get the full list of options for the RequestContext class, you'll want to refer to the [main](Home) wiki page for instructions on how to generate the documentation for the SDK and then review the options in the associated doc.  Below is an example where the timeout value for HTTP requests is set, as well as a default per_page value for API methods that return a list of data:
+There are a number of optional context parameters for the API requests made using the RequestContext.  You can view the full list from master [here](../blob/master/canvas_python_sdk/canvas_sdk/client/request_context.py) or better yet use the instructions on the Home page to generate the documentation for the SDK.  Below is an example where the timeout value for HTTP requests is set, as well as a default per_page value for API methods that return a list of data:
 
 .. code:: python
 

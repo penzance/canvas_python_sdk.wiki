@@ -17,11 +17,20 @@ python setup.py install
 Sphinx was installed along with the SDK. Click here if you need to [reinstall Sphinx](http://sphinx-doc.org/)
 
 ```
-cd canvas_python_sdk
+$cd canvas_python_sdk/canvas_sdk
 
-sphinx-apidoc -F -e -o docs .
+$sphinx-apidoc -F -e -o docs .
 
-cd docs
+$cd docs
 
-make html
+edit conf.py, find the line below:
+#sys.path.insert(0, os.path.abspath("."))
+
+and change it to:
+sys.path.insert(0, os.path.abspath("../.."))
+
+save and close the file
+
+$make html
 ```
+Now you can open the file canvas_python_sdk/canvas_sdk/docs/_build/html/index.html in a browser

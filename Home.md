@@ -11,23 +11,32 @@ pip install git+ssh://git@github.com/penzance/canvas_python_sdk#egg=canvas_sdk
 
 ## Use sphinx to auto generate documentation 
 
-Sphinx was installed along with the SDK. Click here if you need to [reinstall Sphinx](http://sphinx-doc.org/)
+Sphinx should have been installed along with the SDK. If not, details instructions on how to install can be found [here](http://sphinx-doc.org/tutorial.html#install-sphinx).
 
 ```
-$cd canvas_python_sdk/canvas_sdk
+$ cd canvas_python_sdk/canvas_sdk
 
-$sphinx-apidoc -F -e -o docs .
+$ sphinx-apidoc -F -e -o docs .
 
-$cd docs
+$ cd docs
+```
 
-edit conf.py, find the line below:
+Edit conf.py, find the line below:
+
+```
 #sys.path.insert(0, os.path.abspath("."))
+```
 
 and change it to:
+
+```
 sys.path.insert(0, os.path.abspath("../.."))
+```
 
 save and close the file
 
-$make html
 ```
+$ make html
+```
+
 Now you can open the file canvas_python_sdk/canvas_sdk/docs/_build/html/index.html in a browser. You may want to move the docs folder to another location or host it locally.

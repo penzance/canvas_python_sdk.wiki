@@ -18,7 +18,7 @@ Note: If you get an error in the second step that says "UnicodeError: label empt
 ```
 $ cd canvas_python_sdk/canvas_sdk
 
-$ sphinx-apidoc -F -e -o docs 
+$ sphinx-apidoc -F -e -o docs .
 
 $ cd docs
 ```

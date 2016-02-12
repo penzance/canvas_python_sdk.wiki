@@ -13,10 +13,12 @@ pip install git+ssh://git@github.com/penzance/canvas_python_sdk#egg=canvas_sdk
 
 Sphinx should have been installed along with the SDK. If not, details instructions on how to install can be found [here](http://sphinx-doc.org/tutorial.html#install-sphinx).
 
+Note: If you get an error in the second step that says "UnicodeError: label empty or too long" try $ sphinx-apidoc -F -H -e -o docs .
+
 ```
 $ cd canvas_python_sdk/canvas_sdk
 
-$ sphinx-apidoc -F -e -o docs .
+$ sphinx-apidoc -F -e -o docs 
 
 $ cd docs
 ```

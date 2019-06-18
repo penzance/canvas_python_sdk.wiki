@@ -6,7 +6,7 @@ This will serve as a temporary home for sample code and documentation related to
 
 To install the latest version from master:
 ```
-pip install git+ssh://git@github.com/penzance/canvas_python_sdk#egg=canvas_sdk
+pip install git+ssh://git@github.com/penzance/canvas_python_sdk#egg=canvas-python-sdk
 ```
 
 ## Use sphinx to auto generate documentation 
